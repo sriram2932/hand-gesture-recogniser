@@ -1,0 +1,19 @@
+Hand gesture recogniser demo
+Synthetic landmarks only. No camera, no MediaPipe.
+
+Hand   Expected     Classified   Fingers up
+-------------------------------------------
+Left   Peace sign   Peace sign   index, middle
+Right  Peace sign   Peace sign   index, middle
+Left   Rock on      Rock on      index, pinky
+Right  Rock on      Rock on      index, pinky
+Left   Open palm    Open palm    thumb, index, middle, ring, pinky
+Right  Open palm    Open palm    thumb, index, middle, ring, pinky
+Left   Pointing     Pointing     index
+Right  Pointing     Pointing     index
+Left   Fist         Fist         none
+Right  Fist         Fist         none
+Left   Call me      Call me      thumb, pinky
+Right  Call me      Call me      thumb, pinky
+
+12 of 12 synthetic cases classified as expected.
